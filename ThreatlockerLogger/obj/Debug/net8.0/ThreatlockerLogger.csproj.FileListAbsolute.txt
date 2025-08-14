@@ -1,0 +1,14 @@
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\bin\Debug\net8.0\ThreatlockerLogger.exe
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\bin\Debug\net8.0\ThreatlockerLogger.deps.json
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\bin\Debug\net8.0\ThreatlockerLogger.runtimeconfig.json
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\bin\Debug\net8.0\ThreatlockerLogger.dll
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\bin\Debug\net8.0\ThreatlockerLogger.pdb
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\ThreatlockerLogger.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\ThreatlockerLogger.AssemblyInfoInputs.cache
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\ThreatlockerLogger.AssemblyInfo.cs
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\ThreatlockerLogger.csproj.CoreCompileInputs.cache
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\ThreatlockerLogger.dll
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\refint\ThreatlockerLogger.dll
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\ThreatlockerLogger.pdb
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\ThreatlockerLogger.genruntimeconfig.cache
+C:\Users\happy\OneDrive\Desktop\ThreatlockerLogger\ThreatlockerLogger\obj\Debug\net8.0\ref\ThreatlockerLogger.dll
